@@ -1,0 +1,9 @@
+# IntelliLab v2.5 Patch Notes
+# Apply these updates to main_v24.py
+#
+# 1. Table preview increased to 500 rows.
+# 2. Graph titles now show Y vs X.
+# 3. Axis labels displayed on graphs.
+# 4. 3D graph shows X/Y/Z titles.
+# 5. Faster table loading for large datasets.
+# 6. File label shows total rows and columns.
