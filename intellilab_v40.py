@@ -107,7 +107,7 @@ class IntelliLabV40(QMainWindow):
         self.dark_mode = True
         self._worker = None
 
-        self.setWindowTitle("IntelliLab  ·  v4.0")
+        self.setWindowTitle("microsoloutions")
         self.resize(1540, 980)
         self.setMinimumSize(1100, 720)
 
